@@ -1,4 +1,4 @@
-# sandeep-segmental
+# SEC Filing Extractor
 
 Upload **10-K** filings (PDF or HTML), extract three custom metrics with an LLM, and review results in a simple web UI.
 
